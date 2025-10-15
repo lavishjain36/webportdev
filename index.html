@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FullStack Java Software Developer Portfolio">
+    <title>Portfolio - FullStack Java Developer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light dark:bg-dark transition-colors duration-300">
+    
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="fixed w-full top-0 z-50 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md shadow-md transition-all duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="text-2xl font-bold text-gray-800 dark:text-white">
+                    <span class="text-blue-600 dark:text-blue-400">&lt;</span>Portfolio<span class="text-blue-600 dark:text-blue-400">/&gt;</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300">Home</a>
+                    <a href="#about" class="nav-link text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300">About</a>
+                    <a href="#skills" class="nav-link text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300">Skills</a>
+                    <a href="#projects" class="nav-link text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300">Projects</a>
+                    <a href="#experience" class="nav-link text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300">Experience</a>
+                    <a href="#contact" class="nav-link text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300">Contact</a>
+                    
+                    <!-- Dark Mode Toggle -->
+                    <button id="theme-toggle" class="p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-300">
+                        <i class="fas fa-moon dark:hidden text-gray-800"></i>
+                        <i class="fas fa-sun hidden dark:inline text-yellow-400"></i>
+                    </button>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center space-x-4">
+                    <button id="theme-toggle-mobile" class="p-2 rounded-lg bg-gray-200 dark:bg-gray-700">
+                        <i class="fas fa-moon dark:hidden text-gray-800"></i>
+                        <i class="fas fa-sun hidden dark:inline text-yellow-400"></i>
+                    </button>
+                    <button id="mobile-menu-toggle" class="text-gray-700 dark:text-gray-300">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <a href="#home" class="block py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300">Home</a>
+                <a href="#about" class="block py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300">About</a>
+                <a href="#skills" class="block py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300">Skills</a>
+                <a href="#projects" class="block py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300">Projects</a>
+                <a href="#experience" class="block py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300">Experience</a>
+                <a href="#contact" class="block py-2 text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors duration-300">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-16 px-6 overflow-hidden bg-gradient-to-br from-blue-50 via-white to-purple-50 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900">
+        <!-- Animated Background Elements -->
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-blue-400/10 rounded-full blur-3xl animate-float"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-purple-400/10 rounded-full blur-3xl animate-float" style="animation-delay: 1s;"></div>
+            <div class="absolute top-1/2 left-1/2 w-80 h-80 bg-pink-400/10 rounded-full blur-3xl animate-float" style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="container mx-auto relative z-10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-12">
+                <div class="flex-1 text-center md:text-left fade-in">
+                    <div class="inline-block px-4 py-2 bg-blue-100 dark:bg-blue-900/30 rounded-full mb-6">
+                        <span class="text-blue-600 dark:text-blue-400 font-semibold text-sm">👋 Welcome to my Portfolio</span>
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-bold text-gray-800 dark:text-white mb-6 leading-tight">
+                        Hi, I'm <span class="bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 bg-clip-text text-transparent">Mithun</span>
+                    </h1>
+                    <h2 class="text-2xl md:text-4xl font-bold text-gray-700 dark:text-gray-200 mb-6">
+                        FullStack Java Software <span class="text-blue-600 dark:text-blue-400">Developer</span>
+                    </h2>
+                    <p class="text-lg md:text-xl text-gray-600 dark:text-gray-400 mb-8 leading-relaxed max-w-2xl">
+                        Passionate about building <span class="font-semibold text-gray-800 dark:text-white">scalable web applications</span> using Java, Spring Boot, React, and modern technologies. 
+                        I transform ideas into elegant solutions with clean code and best practices.
+                    </p>
+                    <div class="flex flex-wrap gap-4 justify-center md:justify-start mb-8">
+                        <a href="#contact" class="group relative px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-xl font-semibold overflow-hidden transition-all duration-300 shadow-lg hover:shadow-2xl hover:shadow-blue-500/50 transform hover:-translate-y-1">
+                            <span class="relative z-10 flex items-center gap-2">
+                                <i class="fas fa-paper-plane"></i>
+                                Get In Touch
+                            </span>
+                            <div class="absolute inset-0 bg-gradient-to-r from-purple-600 to-blue-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        </a>
+                        <a href="assets/resume.pdf" download class="group px-8 py-4 border-2 border-blue-600 dark:border-blue-400 text-blue-600 dark:text-blue-400 rounded-xl font-semibold hover:bg-blue-600 dark:hover:bg-blue-500 hover:text-white transition-all duration-300 transform hover:-translate-y-1 flex items-center gap-2">
+                            <i class="fas fa-download"></i>
+                            Download Resume
+                        </a>
+                    </div>
+                    <div class="flex gap-4 justify-center md:justify-start">
+                        <a href="https://github.com" target="_blank" class="group w-12 h-12 flex items-center justify-center bg-gray-100 dark:bg-gray-800 rounded-lg hover:bg-blue-600 dark:hover:bg-blue-500 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg">
+                            <i class="fab fa-github text-xl text-gray-700 dark:text-gray-300 group-hover:text-white transition-colors"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="group w-12 h-12 flex items-center justify-center bg-gray-100 dark:bg-gray-800 rounded-lg hover:bg-blue-600 dark:hover:bg-blue-500 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg">
+                            <i class="fab fa-linkedin text-xl text-gray-700 dark:text-gray-300 group-hover:text-white transition-colors"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="group w-12 h-12 flex items-center justify-center bg-gray-100 dark:bg-gray-800 rounded-lg hover:bg-blue-600 dark:hover:bg-blue-500 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg">
+                            <i class="fab fa-twitter text-xl text-gray-700 dark:text-gray-300 group-hover:text-white transition-colors"></i>
+                        </a>
+                        <a href="mailto:your.email@example.com" class="group w-12 h-12 flex items-center justify-center bg-gray-100 dark:bg-gray-800 rounded-lg hover:bg-blue-600 dark:hover:bg-blue-500 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg">
+                            <i class="fas fa-envelope text-xl text-gray-700 dark:text-gray-300 group-hover:text-white transition-colors"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="flex-1 flex justify-center slide-in">
+                    <div class="relative">
+                        <!-- Main Circle with Gradient Border -->
+                        <div class="relative w-72 h-72 md:w-96 md:h-96">
+                            <div class="absolute inset-0 bg-gradient-to-br from-blue-500 via-purple-500 to-pink-500 rounded-full animate-pulse-slow blur-xl opacity-50"></div>
+                            <div class="relative w-full h-full rounded-full bg-gradient-to-br from-blue-400 to-purple-600 flex items-center justify-center shadow-2xl overflow-hidden">
+                                <div class="absolute inset-0 bg-black/20"></div>
+                                <i class="fas fa-code text-white text-9xl relative z-10 animate-float"></i>
+                            </div>
+                        </div>
+                        <!-- Floating Elements -->
+                        <div class="absolute -top-6 -left-6 w-20 h-20 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-xl flex items-center justify-center shadow-xl transform rotate-12 hover:rotate-0 transition-transform duration-300">
+                            <i class="fas fa-java text-white text-3xl"></i>
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 w-20 h-20 bg-gradient-to-br from-blue-400 to-cyan-500 rounded-xl flex items-center justify-center shadow-xl transform -rotate-12 hover:rotate-0 transition-transform duration-300">
+                            <i class="fab fa-react text-white text-3xl"></i>
+                        </div>
+                        <div class="absolute top-1/2 -right-8 w-16 h-16 bg-gradient-to-br from-green-400 to-emerald-500 rounded-full flex items-center justify-center shadow-xl animate-bounce-slow">
+                            <i class="fas fa-database text-white text-2xl"></i>
+                        </div>
+                        <div class="absolute top-10 -left-8 w-16 h-16 bg-gradient-to-br from-red-400 to-pink-500 rounded-full flex items-center justify-center shadow-xl animate-bounce-slow" style="animation-delay: 1s;">
+                            <i class="fab fa-docker text-white text-2xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#about" class="flex flex-col items-center text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                <span class="text-sm mb-2">Scroll Down</span>
+                <i class="fas fa-chevron-down text-2xl"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="py-16 px-6 bg-white dark:bg-gray-800 border-y border-gray-200 dark:border-gray-700">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div class="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-500 rounded-2xl mb-4 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-trophy text-white text-2xl"></i>
+                    </div>
+                    <div class="text-4xl font-bold text-gray-800 dark:text-white mb-2" data-counter="3">0</div>
+                    <p class="text-gray-600 dark:text-gray-400 font-medium">Years Experience</p>
+                </div>
+                <div class="text-center group">
+                    <div class="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-500 rounded-2xl mb-4 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-project-diagram text-white text-2xl"></i>
+                    </div>
+                    <div class="text-4xl font-bold text-gray-800 dark:text-white mb-2" data-counter="20">0</div>
+                    <p class="text-gray-600 dark:text-gray-400 font-medium">Projects Completed</p>
+                </div>
+                <div class="text-center group">
+                    <div class="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-orange-500 to-red-500 rounded-2xl mb-4 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-code text-white text-2xl"></i>
+                    </div>
+                    <div class="text-4xl font-bold text-gray-800 dark:text-white mb-2" data-counter="15">0</div>
+                    <p class="text-gray-600 dark:text-gray-400 font-medium">Technologies</p>
+                </div>
+                <div class="text-center group">
+                    <div class="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-pink-500 to-purple-500 rounded-2xl mb-4 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-smile text-white text-2xl"></i>
+                    </div>
+                    <div class="text-4xl font-bold text-gray-800 dark:text-white mb-2" data-counter="100">0</div>
+                    <p class="text-gray-600 dark:text-gray-400 font-medium">Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="relative py-20 px-6 bg-gradient-to-br from-gray-50 to-blue-50 dark:from-gray-800 dark:to-gray-900 overflow-hidden">
+        <!-- Background Decoration -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-blue-400/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-purple-400/5 rounded-full blur-3xl"></div>
+        
+        <div class="container mx-auto max-w-6xl relative z-10">
+            <div class="text-center mb-16 fade-in">
+                <div class="inline-block px-4 py-2 bg-blue-100 dark:bg-blue-900/30 rounded-full mb-4">
+                    <span class="text-blue-600 dark:text-blue-400 font-semibold text-sm">Get to Know Me</span>
+                </div>
+                <h2 class="text-4xl md:text-6xl font-bold text-gray-800 dark:text-white mb-4">
+                    About <span class="bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 bg-clip-text text-transparent">Me</span>
+                </h2>
+                <p class="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">
+                    Passionate developer crafting digital experiences
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="slide-in">
+                    <div class="relative group">
+                        <div class="absolute inset-0 bg-gradient-to-br from-blue-500 to-purple-500 rounded-3xl blur-xl opacity-30 group-hover:opacity-50 transition-opacity duration-300"></div>
+                        <div class="relative bg-gradient-to-br from-blue-100 to-purple-100 dark:from-gray-700 dark:to-gray-600 rounded-3xl p-12 shadow-2xl transform group-hover:scale-105 transition-transform duration-300">
+                            <div class="relative">
+                                <div class="absolute inset-0 bg-gradient-to-br from-blue-400 to-purple-600 rounded-full blur-2xl opacity-20"></div>
+                                <i class="fas fa-user-tie text-9xl text-blue-600 dark:text-blue-400 mx-auto block relative animate-float"></i>
+                            </div>
+                            <!-- Floating Tech Icons -->
+                            <div class="absolute -top-4 -right-4 w-16 h-16 bg-yellow-500 rounded-xl flex items-center justify-center shadow-lg transform rotate-12">
+                                <i class="fas fa-java text-white text-2xl"></i>
+                            </div>
+                            <div class="absolute -bottom-4 -left-4 w-16 h-16 bg-blue-500 rounded-xl flex items-center justify-center shadow-lg transform -rotate-12">
+                                <i class="fab fa-react text-white text-2xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in space-y-6">
+                    <div>
+                        <h3 class="text-3xl md:text-4xl font-bold text-gray-800 dark:text-white mb-4 flex items-center gap-3">
+                            <span class="w-12 h-1 bg-gradient-to-r from-blue-600 to-purple-600"></span>
+                            FullStack Java Developer
+                        </h3>
+                        <p class="text-gray-600 dark:text-gray-300 text-lg leading-relaxed">
+                            I am a dedicated FullStack Java Software Developer with extensive experience in <span class="font-semibold text-blue-600 dark:text-blue-400">designing, developing, and deploying</span> enterprise-level web applications.
+                        </p>
+                    </div>
+                    
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed pl-6 border-l-4 border-blue-600">
+                        With a passion for <span class="font-semibold text-gray-800 dark:text-white">clean code and scalable architecture</span>, I specialize in building robust RESTful APIs using Spring Boot and implementing responsive interfaces with React.
+                    </p>
+                    
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
+                        I thrive in collaborative environments and am committed to continuous learning, staying updated with the latest industry trends and best practices.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4 pt-4">
+                        <div class="group bg-white dark:bg-gray-700 p-5 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-blue-500 transform hover:-translate-y-1">
+                            <div class="flex items-center gap-3 mb-2">
+                                <i class="fas fa-briefcase text-2xl text-blue-600 dark:text-blue-400"></i>
+                                <h4 class="font-bold text-gray-800 dark:text-white">Experience</h4>
+                            </div>
+                            <p class="text-2xl font-bold text-gray-800 dark:text-gray-300">3+ Years</p>
+                        </div>
+                        <div class="group bg-white dark:bg-gray-700 p-5 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-green-500 transform hover:-translate-y-1">
+                            <div class="flex items-center gap-3 mb-2">
+                                <i class="fas fa-project-diagram text-2xl text-green-600 dark:text-green-400"></i>
+                                <h4 class="font-bold text-gray-800 dark:text-white">Projects</h4>
+                            </div>
+                            <p class="text-2xl font-bold text-gray-800 dark:text-gray-300">20+ Done</p>
+                        </div>
+                        <div class="group bg-white dark:bg-gray-700 p-5 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-purple-500 transform hover:-translate-y-1">
+                            <div class="flex items-center gap-3 mb-2">
+                                <i class="fas fa-map-marker-alt text-2xl text-purple-600 dark:text-purple-400"></i>
+                                <h4 class="font-bold text-gray-800 dark:text-white">Location</h4>
+                            </div>
+                            <p class="text-2xl font-bold text-gray-800 dark:text-gray-300">Remote</p>
+                        </div>
+                        <div class="group bg-white dark:bg-gray-700 p-5 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 border-l-4 border-orange-500 transform hover:-translate-y-1">
+                            <div class="flex items-center gap-3 mb-2">
+                                <i class="fas fa-check-circle text-2xl text-orange-600 dark:text-orange-400"></i>
+                                <h4 class="font-bold text-gray-800 dark:text-white">Status</h4>
+                            </div>
+                            <p class="text-2xl font-bold text-gray-800 dark:text-gray-300">Available</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="relative py-20 px-6 bg-white dark:bg-gray-800 overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5 dark:opacity-10">
+            <div class="absolute top-0 left-0 w-full h-full" style="background-image: radial-gradient(circle, #3b82f6 1px, transparent 1px); background-size: 30px 30px;"></div>
+        </div>
+        
+        <div class="container mx-auto max-w-6xl relative z-10">
+            <div class="text-center mb-16 fade-in">
+                <div class="inline-block px-4 py-2 bg-blue-100 dark:bg-blue-900/30 rounded-full mb-4">
+                    <span class="text-blue-600 dark:text-blue-400 font-semibold text-sm">💻 What I Do Best</span>
+                </div>
+                <h2 class="text-4xl md:text-6xl font-bold text-gray-800 dark:text-white mb-4">
+                    Technical <span class="bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 bg-clip-text text-transparent">Skills</span>
+                </h2>
+                <p class="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">
+                    Proficient in modern technologies and frameworks
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Backend Skills -->
+                <div class="skill-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-server text-4xl text-blue-600 dark:text-blue-400 mr-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white">Backend</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Java</span>
+                            <span class="text-blue-600 dark:text-blue-400 font-semibold">95%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: 95%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Spring Boot</span>
+                            <span class="text-blue-600 dark:text-blue-400 font-semibold">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Hibernate/JPA</span>
+                            <span class="text-blue-600 dark:text-blue-400 font-semibold">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">RESTful APIs</span>
+                            <span class="text-blue-600 dark:text-blue-400 font-semibold">92%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-blue-600 h-2 rounded-full" style="width: 92%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frontend Skills -->
+                <div class="skill-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-code text-4xl text-purple-600 dark:text-purple-400 mr-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white">Frontend</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">React.js</span>
+                            <span class="text-purple-600 dark:text-purple-400 font-semibold">88%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-purple-600 h-2 rounded-full" style="width: 88%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">JavaScript</span>
+                            <span class="text-purple-600 dark:text-purple-400 font-semibold">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-purple-600 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">HTML/CSS</span>
+                            <span class="text-purple-600 dark:text-purple-400 font-semibold">95%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-purple-600 h-2 rounded-full" style="width: 95%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Tailwind CSS</span>
+                            <span class="text-purple-600 dark:text-purple-400 font-semibold">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-purple-600 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database Skills -->
+                <div class="skill-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-database text-4xl text-green-600 dark:text-green-400 mr-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white">Database</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">MySQL</span>
+                            <span class="text-green-600 dark:text-green-400 font-semibold">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-green-600 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">PostgreSQL</span>
+                            <span class="text-green-600 dark:text-green-400 font-semibold">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-green-600 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">MongoDB</span>
+                            <span class="text-green-600 dark:text-green-400 font-semibold">80%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-green-600 h-2 rounded-full" style="width: 80%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Redis</span>
+                            <span class="text-green-600 dark:text-green-400 font-semibold">75%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-green-600 h-2 rounded-full" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DevOps & Tools -->
+                <div class="skill-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-tools text-4xl text-orange-600 dark:text-orange-400 mr-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white">DevOps</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Git/GitHub</span>
+                            <span class="text-orange-600 dark:text-orange-400 font-semibold">92%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-orange-600 h-2 rounded-full" style="width: 92%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Docker</span>
+                            <span class="text-orange-600 dark:text-orange-400 font-semibold">82%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-orange-600 h-2 rounded-full" style="width: 82%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Jenkins</span>
+                            <span class="text-orange-600 dark:text-orange-400 font-semibold">78%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-orange-600 h-2 rounded-full" style="width: 78%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">AWS</span>
+                            <span class="text-orange-600 dark:text-orange-400 font-semibold">75%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-orange-600 h-2 rounded-full" style="width: 75%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Architecture & Design -->
+                <div class="skill-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-project-diagram text-4xl text-red-600 dark:text-red-400 mr-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white">Architecture</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Microservices</span>
+                            <span class="text-red-600 dark:text-red-400 font-semibold">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-red-600 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Design Patterns</span>
+                            <span class="text-red-600 dark:text-red-400 font-semibold">88%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-red-600 h-2 rounded-full" style="width: 88%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">System Design</span>
+                            <span class="text-red-600 dark:text-red-400 font-semibold">82%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-red-600 h-2 rounded-full" style="width: 82%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Agile/Scrum</span>
+                            <span class="text-red-600 dark:text-red-400 font-semibold">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-red-600 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Technologies -->
+                <div class="skill-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-layer-group text-4xl text-indigo-600 dark:text-indigo-400 mr-4"></i>
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white">Additional</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Maven/Gradle</span>
+                            <span class="text-indigo-600 dark:text-indigo-400 font-semibold">88%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-indigo-600 h-2 rounded-full" style="width: 88%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">JUnit/Mockito</span>
+                            <span class="text-indigo-600 dark:text-indigo-400 font-semibold">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-indigo-600 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Apache Kafka</span>
+                            <span class="text-indigo-600 dark:text-indigo-400 font-semibold">75%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-indigo-600 h-2 rounded-full" style="width: 75%"></div>
+                        </div>
+                        
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-700 dark:text-gray-300">Postman</span>
+                            <span class="text-indigo-600 dark:text-indigo-400 font-semibold">92%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                            <div class="bg-indigo-600 h-2 rounded-full" style="width: 92%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="relative py-20 px-6 bg-gradient-to-br from-gray-50 to-purple-50 dark:from-gray-900 dark:to-gray-800 overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute top-20 right-0 w-96 h-96 bg-purple-400/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-0 w-96 h-96 bg-blue-400/5 rounded-full blur-3xl"></div>
+        
+        <div class="container mx-auto max-w-6xl relative z-10">
+            <div class="text-center mb-16 fade-in">
+                <div class="inline-block px-4 py-2 bg-purple-100 dark:bg-purple-900/30 rounded-full mb-4">
+                    <span class="text-purple-600 dark:text-purple-400 font-semibold text-sm">🚀 My Work</span>
+                </div>
+                <h2 class="text-4xl md:text-6xl font-bold text-gray-800 dark:text-white mb-4">
+                    Featured <span class="bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 bg-clip-text text-transparent">Projects</span>
+                </h2>
+                <p class="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">
+                    Showcasing my best work and achievements
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="group project-card bg-white dark:bg-gray-800 rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-200 dark:border-gray-700">
+                    <div class="relative h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center overflow-hidden">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+                        <i class="fas fa-shopping-cart text-white text-7xl relative z-10 group-hover:scale-110 transition-transform duration-300"></i>
+                        <div class="absolute top-4 right-4 px-3 py-1 bg-white/20 backdrop-blur-sm rounded-full text-white text-xs font-semibold">
+                            Featured
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                            E-Commerce Platform
+                        </h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4 leading-relaxed">
+                            Full-featured e-commerce application with payment integration, cart management, and admin dashboard. 
+                            Built with Spring Boot and React.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900/50 text-blue-600 dark:text-blue-300 rounded-lg text-sm font-semibold">Java</span>
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900/50 text-green-600 dark:text-green-300 rounded-lg text-sm font-semibold">Spring Boot</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900/50 text-purple-600 dark:text-purple-300 rounded-lg text-sm font-semibold">React</span>
+                            <span class="px-3 py-1 bg-yellow-100 dark:bg-yellow-900/50 text-yellow-600 dark:text-yellow-300 rounded-lg text-sm font-semibold">MySQL</span>
+                        </div>
+                        <div class="flex gap-4 pt-4 border-t border-gray-200 dark:border-gray-700">
+                            <a href="#" class="flex-1 flex items-center justify-center gap-2 py-2 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 transition-colors font-semibold">
+                                <i class="fab fa-github"></i> Code
+                            </a>
+                            <a href="#" class="flex-1 flex items-center justify-center gap-2 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors font-semibold">
+                                <i class="fas fa-external-link-alt"></i> Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card bg-gray-50 dark:bg-gray-900 rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                        <i class="fas fa-tasks text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white mb-3">Task Management System</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">
+                            Collaborative task management tool with real-time updates, team collaboration features, 
+                            and progress tracking. Microservices architecture.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm">Spring Cloud</span>
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-600 dark:text-green-300 rounded-full text-sm">Kafka</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-600 dark:text-purple-300 rounded-full text-sm">React</span>
+                            <span class="px-3 py-1 bg-red-100 dark:bg-red-900 text-red-600 dark:text-red-300 rounded-full text-sm">Redis</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center">
+                                <i class="fab fa-github mr-2"></i> Code
+                            </a>
+                            <a href="#" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center">
+                                <i class="fas fa-external-link-alt mr-2"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card bg-gray-50 dark:bg-gray-900 rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                        <i class="fas fa-blog text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white mb-3">Blogging Platform</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">
+                            Modern blogging platform with rich text editor, user authentication, comments system, 
+                            and content management. SEO optimized.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm">Spring Boot</span>
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-600 dark:text-green-300 rounded-full text-sm">JWT</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-600 dark:text-purple-300 rounded-full text-sm">Next.js</span>
+                            <span class="px-3 py-1 bg-yellow-100 dark:bg-yellow-900 text-yellow-600 dark:text-yellow-300 rounded-full text-sm">PostgreSQL</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center">
+                                <i class="fab fa-github mr-2"></i> Code
+                            </a>
+                            <a href="#" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center">
+                                <i class="fas fa-external-link-alt mr-2"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card bg-gray-50 dark:bg-gray-900 rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-red-400 to-red-600 flex items-center justify-center">
+                        <i class="fas fa-chart-line text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white mb-3">Analytics Dashboard</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">
+                            Real-time analytics dashboard with data visualization, reporting features, and export 
+                            functionality. Handles large datasets efficiently.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm">Spring Boot</span>
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-600 dark:text-green-300 rounded-full text-sm">WebSocket</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-600 dark:text-purple-300 rounded-full text-sm">Chart.js</span>
+                            <span class="px-3 py-1 bg-yellow-100 dark:bg-yellow-900 text-yellow-600 dark:text-yellow-300 rounded-full text-sm">MongoDB</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center">
+                                <i class="fab fa-github mr-2"></i> Code
+                            </a>
+                            <a href="#" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center">
+                                <i class="fas fa-external-link-alt mr-2"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card bg-gray-50 dark:bg-gray-900 rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-yellow-400 to-yellow-600 flex items-center justify-center">
+                        <i class="fas fa-users text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white mb-3">Social Media App</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">
+                            Social networking platform with posts, likes, comments, friend requests, and messaging. 
+                            Built with modern tech stack.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm">Java</span>
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-600 dark:text-green-300 rounded-full text-sm">Spring Security</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-600 dark:text-purple-300 rounded-full text-sm">React</span>
+                            <span class="px-3 py-1 bg-red-100 dark:bg-red-900 text-red-600 dark:text-red-300 rounded-full text-sm">MySQL</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center">
+                                <i class="fab fa-github mr-2"></i> Code
+                            </a>
+                            <a href="#" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center">
+                                <i class="fas fa-external-link-alt mr-2"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card bg-gray-50 dark:bg-gray-900 rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-indigo-400 to-indigo-600 flex items-center justify-center">
+                        <i class="fas fa-cloud text-white text-6xl"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 dark:text-white mb-3">Cloud Storage Service</h3>
+                        <p class="text-gray-600 dark:text-gray-400 mb-4">
+                            Secure cloud storage solution with file upload, sharing, and management. Integrated 
+                            with AWS S3 for scalable storage.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 dark:bg-blue-900 text-blue-600 dark:text-blue-300 rounded-full text-sm">Spring Boot</span>
+                            <span class="px-3 py-1 bg-green-100 dark:bg-green-900 text-green-600 dark:text-green-300 rounded-full text-sm">AWS S3</span>
+                            <span class="px-3 py-1 bg-purple-100 dark:bg-purple-900 text-purple-600 dark:text-purple-300 rounded-full text-sm">React</span>
+                            <span class="px-3 py-1 bg-yellow-100 dark:bg-yellow-900 text-yellow-600 dark:text-yellow-300 rounded-full text-sm">Docker</span>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center">
+                                <i class="fab fa-github mr-2"></i> Code
+                            </a>
+                            <a href="#" class="text-blue-600 dark:text-blue-400 hover:underline flex items-center">
+                                <i class="fas fa-external-link-alt mr-2"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="relative py-20 px-6 bg-white dark:bg-gray-800 overflow-hidden">
+        <!-- Background Decoration -->
+        <div class="absolute top-0 left-0 w-96 h-96 bg-green-400/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-blue-400/5 rounded-full blur-3xl"></div>
+        
+        <div class="container mx-auto max-w-6xl relative z-10">
+            <div class="text-center mb-16 fade-in">
+                <div class="inline-block px-4 py-2 bg-green-100 dark:bg-green-900/30 rounded-full mb-4">
+                    <span class="text-green-600 dark:text-green-400 font-semibold text-sm">📚 My Journey</span>
+                </div>
+                <h2 class="text-4xl md:text-6xl font-bold text-gray-800 dark:text-white mb-4">
+                    Experience & <span class="bg-gradient-to-r from-green-600 to-blue-600 dark:from-green-400 dark:to-blue-400 bg-clip-text text-transparent">Education</span>
+                </h2>
+                <p class="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">
+                    My professional career and academic background
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Experience -->
+                <div>
+                    <h3 class="text-3xl font-bold text-gray-800 dark:text-white mb-8 flex items-center">
+                        <i class="fas fa-briefcase text-blue-600 dark:text-blue-400 mr-4"></i>
+                        Experience
+                    </h3>
+                    <div class="space-y-8">
+                        <!-- Experience 1 -->
+                        <div class="experience-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg border-l-4 border-blue-600">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="text-xl font-bold text-gray-800 dark:text-white">Senior FullStack Developer</h4>
+                                <span class="text-sm text-blue-600 dark:text-blue-400 font-semibold">2022 - Present</span>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-400 font-semibold mb-3">Tech Solutions Inc.</p>
+                            <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 space-y-2">
+                                <li>Led development of microservices architecture serving 1M+ users</li>
+                                <li>Implemented CI/CD pipelines reducing deployment time by 60%</li>
+                                <li>Mentored team of 5 junior developers</li>
+                                <li>Optimized database queries improving performance by 40%</li>
+                            </ul>
+                        </div>
+
+                        <!-- Experience 2 -->
+                        <div class="experience-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="text-xl font-bold text-gray-800 dark:text-white">Java Developer</h4>
+                                <span class="text-sm text-purple-600 dark:text-purple-400 font-semibold">2020 - 2022</span>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-400 font-semibold mb-3">Digital Innovations Ltd.</p>
+                            <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 space-y-2">
+                                <li>Developed RESTful APIs using Spring Boot and Hibernate</li>
+                                <li>Built responsive frontend interfaces with React and Redux</li>
+                                <li>Collaborated with cross-functional teams in Agile environment</li>
+                                <li>Integrated third-party payment gateways and APIs</li>
+                            </ul>
+                        </div>
+
+                        <!-- Experience 3 -->
+                        <div class="experience-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg border-l-4 border-green-600">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="text-xl font-bold text-gray-800 dark:text-white">Junior Software Engineer</h4>
+                                <span class="text-sm text-green-600 dark:text-green-400 font-semibold">2019 - 2020</span>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-400 font-semibold mb-3">StartUp Technologies</p>
+                            <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 space-y-2">
+                                <li>Assisted in developing web applications using Java and JavaScript</li>
+                                <li>Wrote unit tests using JUnit and Mockito</li>
+                                <li>Participated in code reviews and sprint planning</li>
+                                <li>Fixed bugs and improved application stability</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div>
+                    <h3 class="text-3xl font-bold text-gray-800 dark:text-white mb-8 flex items-center">
+                        <i class="fas fa-graduation-cap text-blue-600 dark:text-blue-400 mr-4"></i>
+                        Education
+                    </h3>
+                    <div class="space-y-8">
+                        <!-- Education 1 -->
+                        <div class="education-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg border-l-4 border-blue-600">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="text-xl font-bold text-gray-800 dark:text-white">Bachelor of Computer Science</h4>
+                                <span class="text-sm text-blue-600 dark:text-blue-400 font-semibold">2015 - 2019</span>
+                            </div>
+                            <p class="text-gray-600 dark:text-gray-400 font-semibold mb-3">University of Technology</p>
+                            <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 space-y-2">
+                                <li>Major in Software Engineering</li>
+                                <li>GPA: 3.8/4.0</li>
+                                <li>Dean's List for Academic Excellence</li>
+                                <li>Final Year Project: E-Learning Management System</li>
+                            </ul>
+                        </div>
+
+                        <!-- Certifications Carousel -->
+                        <div class="education-card bg-gradient-to-br from-orange-50 to-red-50 dark:from-gray-800 dark:to-gray-700 p-6 rounded-2xl shadow-xl border-l-4 border-orange-600">
+                            <div class="flex items-center justify-between mb-6">
+                                <h4 class="text-2xl font-bold text-gray-800 dark:text-white flex items-center gap-2">
+                                    <i class="fas fa-award text-orange-600 dark:text-orange-400"></i>
+                                    Certifications
+                                </h4>
+                                <div class="flex items-center gap-2">
+                                    <span class="text-sm text-gray-600 dark:text-gray-400">
+                                        <span id="current-cert">1</span> / <span id="total-certs">4</span>
+                                    </span>
+                                </div>
+                            </div>
+                            
+                            <!-- Carousel Container -->
+                            <div class="relative">
+                                <!-- Carousel Wrapper -->
+                                <div class="overflow-hidden rounded-xl">
+                                    <div id="cert-carousel" class="flex transition-transform duration-500 ease-out">
+                                        <!-- Slide 1 -->
+                                        <div class="cert-slide min-w-full px-2">
+                                            <div class="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg transform transition-all duration-300 hover:scale-105">
+                                                <div class="flex flex-col items-center text-center">
+                                                    <div class="w-20 h-20 bg-gradient-to-br from-orange-500 to-red-500 rounded-full flex items-center justify-center mb-4 animate-pulse-slow">
+                                                        <i class="fas fa-certificate text-white text-3xl"></i>
+                                                    </div>
+                                                    <h5 class="text-xl font-bold text-gray-800 dark:text-white mb-2">
+                                                        Oracle Certified Professional
+                                                    </h5>
+                                                    <p class="text-lg text-blue-600 dark:text-blue-400 font-semibold mb-3">
+                                                        Java SE 11 Developer
+                                                    </p>
+                                                    <div class="flex items-center gap-2 text-gray-600 dark:text-gray-400 mb-3">
+                                                        <i class="fas fa-building"></i>
+                                                        <span>Oracle</span>
+                                                    </div>
+                                                    <div class="flex items-center gap-2 text-gray-500 dark:text-gray-500">
+                                                        <i class="fas fa-calendar"></i>
+                                                        <span>2021</span>
+                                                    </div>
+                                                    <div class="mt-4 px-4 py-2 bg-orange-100 dark:bg-orange-900/30 rounded-full">
+                                                        <span class="text-orange-600 dark:text-orange-400 font-semibold text-sm">Verified</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <!-- Slide 2 -->
+                                        <div class="cert-slide min-w-full px-2">
+                                            <div class="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg transform transition-all duration-300 hover:scale-105">
+                                                <div class="flex flex-col items-center text-center">
+                                                    <div class="w-20 h-20 bg-gradient-to-br from-yellow-500 to-orange-500 rounded-full flex items-center justify-center mb-4 animate-pulse-slow">
+                                                        <i class="fab fa-aws text-white text-3xl"></i>
+                                                    </div>
+                                                    <h5 class="text-xl font-bold text-gray-800 dark:text-white mb-2">
+                                                        AWS Certified
+                                                    </h5>
+                                                    <p class="text-lg text-blue-600 dark:text-blue-400 font-semibold mb-3">
+                                                        Solutions Architect
+                                                    </p>
+                                                    <div class="flex items-center gap-2 text-gray-600 dark:text-gray-400 mb-3">
+                                                        <i class="fas fa-building"></i>
+                                                        <span>Amazon Web Services</span>
+                                                    </div>
+                                                    <div class="flex items-center gap-2 text-gray-500 dark:text-gray-500">
+                                                        <i class="fas fa-calendar"></i>
+                                                        <span>2022</span>
+                                                    </div>
+                                                    <div class="mt-4 px-4 py-2 bg-orange-100 dark:bg-orange-900/30 rounded-full">
+                                                        <span class="text-orange-600 dark:text-orange-400 font-semibold text-sm">Verified</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <!-- Slide 3 -->
+                                        <div class="cert-slide min-w-full px-2">
+                                            <div class="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg transform transition-all duration-300 hover:scale-105">
+                                                <div class="flex flex-col items-center text-center">
+                                                    <div class="w-20 h-20 bg-gradient-to-br from-green-500 to-emerald-500 rounded-full flex items-center justify-center mb-4 animate-pulse-slow">
+                                                        <i class="fas fa-leaf text-white text-3xl"></i>
+                                                    </div>
+                                                    <h5 class="text-xl font-bold text-gray-800 dark:text-white mb-2">
+                                                        Spring Professional
+                                                    </h5>
+                                                    <p class="text-lg text-blue-600 dark:text-blue-400 font-semibold mb-3">
+                                                        Certification
+                                                    </p>
+                                                    <div class="flex items-center gap-2 text-gray-600 dark:text-gray-400 mb-3">
+                                                        <i class="fas fa-building"></i>
+                                                        <span>Pivotal</span>
+                                                    </div>
+                                                    <div class="flex items-center gap-2 text-gray-500 dark:text-gray-500">
+                                                        <i class="fas fa-calendar"></i>
+                                                        <span>2021</span>
+                                                    </div>
+                                                    <div class="mt-4 px-4 py-2 bg-orange-100 dark:bg-orange-900/30 rounded-full">
+                                                        <span class="text-orange-600 dark:text-orange-400 font-semibold text-sm">Verified</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <!-- Slide 4 -->
+                                        <div class="cert-slide min-w-full px-2">
+                                            <div class="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg transform transition-all duration-300 hover:scale-105">
+                                                <div class="flex flex-col items-center text-center">
+                                                    <div class="w-20 h-20 bg-gradient-to-br from-blue-500 to-purple-500 rounded-full flex items-center justify-center mb-4 animate-pulse-slow">
+                                                        <i class="fas fa-users text-white text-3xl"></i>
+                                                    </div>
+                                                    <h5 class="text-xl font-bold text-gray-800 dark:text-white mb-2">
+                                                        Certified Scrum Master
+                                                    </h5>
+                                                    <p class="text-lg text-blue-600 dark:text-blue-400 font-semibold mb-3">
+                                                        (CSM)
+                                                    </p>
+                                                    <div class="flex items-center gap-2 text-gray-600 dark:text-gray-400 mb-3">
+                                                        <i class="fas fa-building"></i>
+                                                        <span>Scrum Alliance</span>
+                                                    </div>
+                                                    <div class="flex items-center gap-2 text-gray-500 dark:text-gray-500">
+                                                        <i class="fas fa-calendar"></i>
+                                                        <span>2020</span>
+                                                    </div>
+                                                    <div class="mt-4 px-4 py-2 bg-orange-100 dark:bg-orange-900/30 rounded-full">
+                                                        <span class="text-orange-600 dark:text-orange-400 font-semibold text-sm">Verified</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Navigation Arrows -->
+                                <button id="cert-prev" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 w-10 h-10 bg-white dark:bg-gray-700 rounded-full shadow-lg flex items-center justify-center text-gray-800 dark:text-white hover:bg-orange-600 hover:text-white transition-all duration-300 z-10 group">
+                                    <i class="fas fa-chevron-left group-hover:scale-125 transition-transform"></i>
+                                </button>
+                                <button id="cert-next" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 w-10 h-10 bg-white dark:bg-gray-700 rounded-full shadow-lg flex items-center justify-center text-gray-800 dark:text-white hover:bg-orange-600 hover:text-white transition-all duration-300 z-10 group">
+                                    <i class="fas fa-chevron-right group-hover:scale-125 transition-transform"></i>
+                                </button>
+                            </div>
+                            
+                            <!-- Dot Indicators -->
+                            <div class="flex justify-center gap-2 mt-6">
+                                <button class="cert-dot w-3 h-3 rounded-full bg-orange-600 transition-all duration-300" data-index="0"></button>
+                                <button class="cert-dot w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-600 transition-all duration-300 hover:bg-orange-400" data-index="1"></button>
+                                <button class="cert-dot w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-600 transition-all duration-300 hover:bg-orange-400" data-index="2"></button>
+                                <button class="cert-dot w-3 h-3 rounded-full bg-gray-300 dark:bg-gray-600 transition-all duration-300 hover:bg-orange-400" data-index="3"></button>
+                            </div>
+                        </div>
+
+                        <!-- Additional Training -->
+                        <div class="education-card bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                            <h4 class="text-xl font-bold text-gray-800 dark:text-white mb-4">Additional Training</h4>
+                            <ul class="list-disc list-inside text-gray-600 dark:text-gray-400 space-y-2">
+                                <li>Microservices Architecture - Udemy (2022)</li>
+                                <li>Docker and Kubernetes - Coursera (2022)</li>
+                                <li>React Advanced Patterns - Frontend Masters (2021)</li>
+                                <li>System Design Interview Preparation - Educative (2023)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="relative py-20 px-6 bg-gradient-to-br from-blue-50 to-purple-50 dark:from-gray-900 dark:to-gray-800 overflow-hidden">
+        <!-- Background Elements -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-blue-400/10 rounded-full blur-3xl animate-float"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-purple-400/10 rounded-full blur-3xl animate-float" style="animation-delay: 1.5s;"></div>
+        
+        <div class="container mx-auto max-w-6xl relative z-10">
+            <div class="text-center mb-16 fade-in">
+                <div class="inline-block px-4 py-2 bg-blue-100 dark:bg-blue-900/30 rounded-full mb-4">
+                    <span class="text-blue-600 dark:text-blue-400 font-semibold text-sm">📬 Let's Connect</span>
+                </div>
+                <h2 class="text-4xl md:text-6xl font-bold text-gray-800 dark:text-white mb-4">
+                    Get In <span class="bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 bg-clip-text text-transparent">Touch</span>
+                </h2>
+                <p class="text-gray-600 dark:text-gray-400 text-lg max-w-2xl mx-auto">
+                    Have a project in mind? Let's work together!
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div class="slide-in">
+                    <h3 class="text-2xl font-bold text-gray-800 dark:text-white mb-6">Contact Information</h3>
+                    <p class="text-gray-600 dark:text-gray-400 mb-8 leading-relaxed">
+                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. 
+                        Feel free to reach out through any of the following channels.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-blue-100 dark:bg-blue-900 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-blue-600 dark:text-blue-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Email</p>
+                                <a href="mailto:your.email@example.com" class="text-gray-800 dark:text-white font-semibold hover:text-blue-600 dark:hover:text-blue-400">
+                                    your.email@example.com
+                                </a>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-green-100 dark:bg-green-900 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-green-600 dark:text-green-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Phone</p>
+                                <a href="tel:+1234567890" class="text-gray-800 dark:text-white font-semibold hover:text-blue-600 dark:hover:text-blue-400">
+                                    +1 (234) 567-890
+                                </a>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-purple-100 dark:bg-purple-900 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-purple-600 dark:text-purple-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">Location</p>
+                                <p class="text-gray-800 dark:text-white font-semibold">New York, USA</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <h4 class="text-xl font-bold text-gray-800 dark:text-white mb-4">Follow Me</h4>
+                        <div class="flex gap-4">
+                            <a href="https://github.com" target="_blank" class="w-12 h-12 bg-gray-800 dark:bg-gray-700 rounded-full flex items-center justify-center text-white hover:bg-blue-600 transition-colors duration-300">
+                                <i class="fab fa-github text-xl"></i>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white hover:bg-blue-700 transition-colors duration-300">
+                                <i class="fab fa-linkedin text-xl"></i>
+                            </a>
+                            <a href="https://twitter.com" target="_blank" class="w-12 h-12 bg-sky-500 rounded-full flex items-center justify-center text-white hover:bg-sky-600 transition-colors duration-300">
+                                <i class="fab fa-twitter text-xl"></i>
+                            </a>
+                            <a href="https://stackoverflow.com" target="_blank" class="w-12 h-12 bg-orange-500 rounded-full flex items-center justify-center text-white hover:bg-orange-600 transition-colors duration-300">
+                                <i class="fab fa-stack-overflow text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="fade-in">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-gray-700 dark:text-gray-300 font-semibold mb-2">Your Name</label>
+                            <input type="text" id="name" name="name" required 
+                                   class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600 bg-white dark:bg-gray-700 text-gray-800 dark:text-white">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 dark:text-gray-300 font-semibold mb-2">Your Email</label>
+                            <input type="email" id="email" name="email" required 
+                                   class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600 bg-white dark:bg-gray-700 text-gray-800 dark:text-white">
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-gray-700 dark:text-gray-300 font-semibold mb-2">Subject</label>
+                            <input type="text" id="subject" name="subject" required 
+                                   class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600 bg-white dark:bg-gray-700 text-gray-800 dark:text-white">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-700 dark:text-gray-300 font-semibold mb-2">Message</label>
+                            <textarea id="message" name="message" rows="5" required 
+                                      class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600 bg-white dark:bg-gray-700 text-gray-800 dark:text-white resize-none"></textarea>
+                        </div>
+                        <button type="submit" 
+                                class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 dark:bg-black text-white py-8 px-6">
+        <div class="container mx-auto text-center">
+            <p class="text-gray-400 mb-4">
+                Designed & Built by <span class="text-blue-400 font-semibold">Your Name</span>
+            </p>
+            <p class="text-gray-500 text-sm">
+                &copy; 2024 All rights reserved. Made with <i class="fas fa-heart text-red-500"></i> and <i class="fas fa-coffee text-yellow-600"></i>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+
